@@ -1,0 +1,11 @@
+/* Site-wide CSS that doesn't fit in Bricks classes. Loaded only if non-empty. */
+
+.clickex-notice {
+	padding: 1rem 1.25rem;
+	border-left: 4px solid currentColor;
+	border-radius: 4px;
+}
+.clickex-notice--info    { color: #0b4f8a; background: #eaf3fb; }
+.clickex-notice--success { color: #1d6b3a; background: #e9f6ee; }
+.clickex-notice--warning { color: #8a5a00; background: #fdf4e3; }
+.clickex-notice > :last-child { margin-bottom: 0; }

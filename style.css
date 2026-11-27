@@ -1,0 +1,19 @@
+/*
+Theme Name:   Clickex Bricks Child
+Theme URI:    https://github.com/clickex-ltd/bricks-child-starter
+Description:  Starter child theme for Bricks Builder sites, maintained by Clickex.
+Author:       Clickex Ltd.
+Author URI:   https://clickex.ca
+Template:     bricks
+Version:      1.0.0
+Requires PHP: 7.4
+License:      MIT
+License URI:  https://opensource.org/licenses/MIT
+Text Domain:  clickex-child
+*/
+
+/*
+ * Keep this file for small, site-wide overrides only.
+ * Design tokens (colours, type, spacing) belong in Bricks global
+ * variables and classes so editors can manage them in the builder.
+ */
